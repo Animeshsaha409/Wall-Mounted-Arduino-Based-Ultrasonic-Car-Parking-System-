@@ -1,0 +1,2 @@
+# Wall-Mounted-Arduino-Based-Ultrasonic-Car-Parking-System-
+A Wall-Mounted Arduino-Based Ultrasonic Car Parking System that helps drivers park safely by measuring the distance between the vehicle and obstacles. Using an HC-SR04 ultrasonic sensor, Arduino, LEDs, and a buzzer, the system provides real-time proximity alerts, reducing collision risks and improving parking accuracy in garages and limited spaces.
